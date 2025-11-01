@@ -1,0 +1,32 @@
+{
+  "workflows": [
+    {
+      "workflow_file": "examples/sample_workflow.json",
+      "schedule": {
+        "type": "daily",
+        "time": "09:00"
+      }
+    },
+    {
+      "workflow_file": "examples/table_extraction_workflow.json",
+      "schedule": {
+        "type": "hourly"
+      }
+    },
+    {
+      "workflow_file": "examples/form_submission_workflow.json",
+      "schedule": {
+        "type": "weekly",
+        "day": "monday",
+        "time": "10:00"
+      }
+    },
+    {
+      "workflow_file": "examples/sample_workflow.json",
+      "schedule": {
+        "type": "interval",
+        "value": "30"
+      }
+    }
+  ]
+}

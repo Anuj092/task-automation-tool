@@ -1,0 +1,18 @@
+{
+  "workflow_id": "sample_data_extraction",
+  "task_id": "sample_data_extraction_20251101_190959",
+  "start_time": "2025-11-01T19:09:59.071742",
+  "steps": [
+    {
+      "step_index": 0,
+      "name": "Navigate to Portal",
+      "type": "web_navigation",
+      "success": false,
+      "start_time": "2025-11-01T19:09:59.072752",
+      "end_time": "2025-11-01T19:10:04.696623"
+    }
+  ],
+  "success": false,
+  "data": {},
+  "end_time": "2025-11-01T19:10:04.697661"
+}

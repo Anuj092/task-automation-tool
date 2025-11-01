@@ -1,0 +1,513 @@
+2025-11-01 18:58:42,397 - logger - INFO - Loading workflow from: examples/sample_workflow.json
+2025-11-01 18:58:42,397 - logger - INFO - Workflow loaded: sample_data_extraction
+2025-11-01 18:58:42,397 - logger - INFO - Starting workflow execution
+2025-11-01 18:58:42,398 - logger - INFO - [Task: sample_data_extraction_20251101_185842] Starting workflow execution: Sample Data Extraction Workflow
+2025-11-01 18:58:42,398 - logger - INFO - [Task: sample_data_extraction_20251101_185842] Executing step: Navigate to Portal (web_navigation)
+2025-11-01 18:58:42,398 - WDM - INFO - ====== WebDriver manager ======
+2025-11-01 18:58:44,380 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 18:58:45,090 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 18:58:45,623 - WDM - INFO - There is no [win64] chromedriver "142.0.7444.59" for browser google-chrome "142.0.7444" in cache
+2025-11-01 18:58:45,623 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 18:58:46,518 - WDM - INFO - WebDriver version 142.0.7444.59 selected
+2025-11-01 18:58:46,525 - WDM - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/142.0.7444.59/win32/chromedriver-win32.zip
+2025-11-01 18:58:46,526 - WDM - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/142.0.7444.59/win32/chromedriver-win32.zip
+2025-11-01 18:58:46,979 - WDM - INFO - Driver downloading response is 200
+2025-11-01 18:58:55,439 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 18:58:57,054 - WDM - INFO - Driver has been saved in cache [C:\Users\Anuj mishra\.wdm\drivers\chromedriver\win64\142.0.7444.59]
+2025-11-01 18:58:57,119 - logger - ERROR - Failed to initialize WebDriver - Exception: [WinError 193] %1 is not a valid Win32 application
+2025-11-01 18:58:57,119 - logger - ERROR - [Task: sample_data_extraction_20251101_185842] Workflow failed at step 0: Navigate to Portal
+2025-11-01 18:58:57,119 - logger - ERROR - Workflow execution failed
+2025-11-01 18:58:57,119 - logger - ERROR - Failed to save data to error_sample_data_extraction_20251101_185842.json - Exception: [WinError 3] The system cannot find the path specified: ''
+2025-11-01 19:00:10,918 - logger - INFO - Loading workflow from: examples/api_only_workflow.json
+2025-11-01 19:00:10,919 - logger - INFO - Workflow loaded: api_test_workflow
+2025-11-01 19:00:10,919 - logger - INFO - Starting workflow execution
+2025-11-01 19:00:10,920 - logger - INFO - [Task: api_test_workflow_20251101_190010] Starting workflow execution: API Test Workflow
+2025-11-01 19:00:10,920 - logger - INFO - [Task: api_test_workflow_20251101_190010] Executing step: Fetch JSON Data (api_request)
+2025-11-01 19:00:13,199 - logger - INFO - [Task: api_test_workflow_20251101_190010] Successful GET request to https://jsonplaceholder.typicode.com/posts/1
+2025-11-01 19:00:13,201 - logger - INFO - [Task: api_test_workflow_20251101_190010] Executing step: Save API Results (data_processing)
+2025-11-01 19:00:13,205 - logger - INFO - [Task: api_test_workflow_20251101_190010] Data saved to JSON file: output/api_test_results.json
+2025-11-01 19:00:13,205 - logger - INFO - [Task: api_test_workflow_20251101_190010] Workflow completed successfully: api_test_workflow
+2025-11-01 19:00:13,207 - logger - INFO - Workflow completed successfully
+2025-11-01 19:00:13,213 - logger - INFO - Data saved to JSON file: results_api_test_workflow_20251101_190010.json
+2025-11-01 19:02:17,737 - logger - INFO - Loading workflow from: examples/sample_workflow.json
+2025-11-01 19:02:17,738 - logger - INFO - Workflow loaded: sample_data_extraction
+2025-11-01 19:02:17,738 - logger - INFO - Starting workflow execution
+2025-11-01 19:02:17,740 - logger - INFO - [Task: sample_data_extraction_20251101_190217] Starting workflow execution: Sample Data Extraction Workflow
+2025-11-01 19:02:17,740 - logger - INFO - [Task: sample_data_extraction_20251101_190217] Executing step: Navigate to Portal (web_navigation)
+2025-11-01 19:02:17,741 - WDM - INFO - ====== WebDriver manager ======
+2025-11-01 19:02:19,986 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 19:02:20,485 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 19:02:21,183 - WDM - INFO - Driver [C:\Users\Anuj mishra\.wdm\drivers\chromedriver\win64\142.0.7444.59\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2025-11-01 19:02:21,247 - logger - WARNING - Chrome setup failed: [WinError 193] %1 is not a valid Win32 application
+2025-11-01 19:02:38,576 - logger - INFO - WebDriver initialized successfully
+2025-11-01 19:02:39,076 - logger - ERROR - [Task: sample_data_extraction_20251101_190217] Failed to navigate to https://example-portal.com/login - Exception: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=142.0.7444.59)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff72bc87a35
+	0x7ff72bc87a90
+	0x7ff72ba016ad
+	0x7ff72b9fe1f8
+	0x7ff72b9eeb69
+	0x7ff72b9f0997
+	0x7ff72b9ef120
+	0x7ff72b9ee8d7
+	0x7ff72b9ee59b
+	0x7ff72b9ec105
+	0x7ff72b9ec99c
+	0x7ff72ba059ba
+	0x7ff72baac72e
+	0x7ff72ba8297a
+	0x7ff72baab8fb
+	0x7ff72ba4b068
+	0x7ff72ba4be93
+	0x7ff72bf429d0
+	0x7ff72bf3ce50
+	0x7ff72bf5cc45
+	0x7ff72bca30ce
+	0x7ff72bcaadbf
+	0x7ff72bc90c14
+	0x7ff72bc90dcf
+	0x7ff72bc76828
+	0x7ff90502e8d7
+	0x7ff906f2c53c
+
+2025-11-01 19:02:39,077 - logger - ERROR - [Task: sample_data_extraction_20251101_190217] Workflow failed at step 0: Navigate to Portal
+2025-11-01 19:02:41,282 - logger - INFO - WebDriver closed successfully
+2025-11-01 19:02:41,283 - logger - ERROR - Workflow execution failed
+2025-11-01 19:02:41,288 - logger - INFO - Data saved to JSON file: error_sample_data_extraction_20251101_190217.json
+2025-11-01 19:03:33,398 - logger - INFO - Loading workflow from: examples/api_only_workflow.json
+2025-11-01 19:03:33,398 - logger - INFO - Workflow loaded: api_test_workflow
+2025-11-01 19:03:33,398 - logger - INFO - Starting workflow execution
+2025-11-01 19:03:33,399 - logger - INFO - [Task: api_test_workflow_20251101_190333] Starting workflow execution: API Test Workflow
+2025-11-01 19:03:33,399 - logger - INFO - [Task: api_test_workflow_20251101_190333] Executing step: Fetch JSON Data (api_request)
+2025-11-01 19:03:34,616 - logger - INFO - [Task: api_test_workflow_20251101_190333] Successful GET request to https://jsonplaceholder.typicode.com/posts/1
+2025-11-01 19:03:34,617 - logger - INFO - [Task: api_test_workflow_20251101_190333] Executing step: Save API Results (data_processing)
+2025-11-01 19:03:34,620 - logger - INFO - [Task: api_test_workflow_20251101_190333] Data saved to JSON file: output/api_test_results.json
+2025-11-01 19:03:34,620 - logger - INFO - [Task: api_test_workflow_20251101_190333] Workflow completed successfully: api_test_workflow
+2025-11-01 19:03:34,622 - logger - INFO - Workflow completed successfully
+2025-11-01 19:03:34,626 - logger - INFO - Data saved to JSON file: results_api_test_workflow_20251101_190333.json
+2025-11-01 19:04:09,133 - logger - INFO - Loading workflow from: examples/web_scraping_workflow.json
+2025-11-01 19:04:09,133 - logger - INFO - Workflow loaded: web_scraping_test
+2025-11-01 19:04:09,135 - logger - INFO - Starting workflow execution
+2025-11-01 19:04:09,135 - logger - INFO - [Task: web_scraping_test_20251101_190409] Starting workflow execution: Web Scraping Test Workflow
+2025-11-01 19:04:09,135 - logger - INFO - [Task: web_scraping_test_20251101_190409] Executing step: Navigate to Test Page (web_navigation)
+2025-11-01 19:04:09,135 - WDM - INFO - ====== WebDriver manager ======
+2025-11-01 19:04:10,994 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 19:04:11,572 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 19:04:12,081 - WDM - INFO - Driver [C:\Users\Anuj mishra\.wdm\drivers\chromedriver\win64\142.0.7444.59\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2025-11-01 19:04:12,086 - logger - WARNING - Chrome setup failed: [WinError 193] %1 is not a valid Win32 application
+2025-11-01 19:04:14,198 - logger - INFO - WebDriver initialized successfully
+2025-11-01 19:04:16,860 - logger - INFO - [Task: web_scraping_test_20251101_190409] Navigated to https://httpbin.org/html
+2025-11-01 19:04:16,861 - logger - INFO - [Task: web_scraping_test_20251101_190409] Executing step: Extract Page Data (web_data_extraction)
+2025-11-01 19:04:16,954 - logger - INFO - [Task: web_scraping_test_20251101_190409] Data extraction completed. Fields extracted: 2/2
+2025-11-01 19:04:16,954 - logger - INFO - [Task: web_scraping_test_20251101_190409] Executing step: Save Web Data (data_processing)
+2025-11-01 19:04:16,956 - logger - INFO - [Task: web_scraping_test_20251101_190409] Data saved to JSON file: output/web_scraping_results.json
+2025-11-01 19:04:16,957 - logger - INFO - [Task: web_scraping_test_20251101_190409] Workflow completed successfully: web_scraping_test
+2025-11-01 19:04:19,149 - logger - INFO - WebDriver closed successfully
+2025-11-01 19:04:19,150 - logger - INFO - Workflow completed successfully
+2025-11-01 19:04:19,165 - logger - INFO - Data saved to JSON file: results_web_scraping_test_20251101_190409.json
+2025-11-01 19:05:19,254 - logger - INFO - Loading workflow from: examples/sample_workflow.json
+2025-11-01 19:05:19,265 - logger - INFO - Workflow loaded: sample_data_extraction
+2025-11-01 19:05:19,265 - logger - INFO - Starting workflow execution
+2025-11-01 19:05:19,268 - logger - INFO - [Task: sample_data_extraction_20251101_190519] Starting workflow execution: Sample Data Extraction Workflow
+2025-11-01 19:05:19,268 - logger - INFO - [Task: sample_data_extraction_20251101_190519] Executing step: Navigate to Portal (web_navigation)
+2025-11-01 19:05:19,269 - WDM - INFO - ====== WebDriver manager ======
+2025-11-01 19:05:21,750 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 19:05:22,327 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 19:05:22,729 - WDM - INFO - Driver [C:\Users\Anuj mishra\.wdm\drivers\chromedriver\win64\142.0.7444.59\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2025-11-01 19:05:22,741 - logger - WARNING - Chrome setup failed: [WinError 193] %1 is not a valid Win32 application
+2025-11-01 19:05:24,541 - logger - INFO - WebDriver initialized successfully
+2025-11-01 19:05:25,220 - logger - ERROR - [Task: sample_data_extraction_20251101_190519] Failed to navigate to https://example-portal.com/login - Exception: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=142.0.7444.59)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff72bc87a35
+	0x7ff72bc87a90
+	0x7ff72ba016ad
+	0x7ff72b9fe1f8
+	0x7ff72b9eeb69
+	0x7ff72b9f0997
+	0x7ff72b9ef120
+	0x7ff72b9ee8d7
+	0x7ff72b9ee59b
+	0x7ff72b9ec105
+	0x7ff72b9ec99c
+	0x7ff72ba059ba
+	0x7ff72baac72e
+	0x7ff72ba8297a
+	0x7ff72baab8fb
+	0x7ff72ba4b068
+	0x7ff72ba4be93
+	0x7ff72bf429d0
+	0x7ff72bf3ce50
+	0x7ff72bf5cc45
+	0x7ff72bca30ce
+	0x7ff72bcaadbf
+	0x7ff72bc90c14
+	0x7ff72bc90dcf
+	0x7ff72bc76828
+	0x7ff90502e8d7
+	0x7ff906f2c53c
+
+2025-11-01 19:05:25,220 - logger - ERROR - [Task: sample_data_extraction_20251101_190519] Workflow failed at step 0: Navigate to Portal
+2025-11-01 19:05:27,402 - logger - INFO - WebDriver closed successfully
+2025-11-01 19:05:27,403 - logger - ERROR - Workflow execution failed
+2025-11-01 19:05:27,417 - logger - INFO - Data saved to JSON file: error_sample_data_extraction_20251101_190519.json
+2025-11-01 19:06:03,651 - logger - INFO - Loading workflow from: examples/web_scraping_workflow.json
+2025-11-01 19:06:03,652 - logger - INFO - Workflow loaded: web_scraping_test
+2025-11-01 19:06:03,652 - logger - INFO - Starting workflow execution
+2025-11-01 19:06:03,652 - logger - INFO - [Task: web_scraping_test_20251101_190603] Starting workflow execution: Web Scraping Test Workflow
+2025-11-01 19:06:03,652 - logger - INFO - [Task: web_scraping_test_20251101_190603] Executing step: Navigate to Test Page (web_navigation)
+2025-11-01 19:06:03,653 - WDM - INFO - ====== WebDriver manager ======
+2025-11-01 19:06:05,148 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 19:06:05,530 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 19:06:05,948 - WDM - INFO - Driver [C:\Users\Anuj mishra\.wdm\drivers\chromedriver\win64\142.0.7444.59\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2025-11-01 19:06:05,962 - logger - WARNING - Chrome setup failed: [WinError 193] %1 is not a valid Win32 application
+2025-11-01 19:06:07,816 - logger - INFO - WebDriver initialized successfully
+2025-11-01 19:06:11,860 - logger - INFO - [Task: web_scraping_test_20251101_190603] Navigated to https://httpbin.org/html
+2025-11-01 19:06:11,861 - logger - INFO - [Task: web_scraping_test_20251101_190603] Executing step: Extract Page Data (web_data_extraction)
+2025-11-01 19:06:11,959 - logger - INFO - [Task: web_scraping_test_20251101_190603] Data extraction completed. Fields extracted: 2/2
+2025-11-01 19:06:11,959 - logger - INFO - [Task: web_scraping_test_20251101_190603] Executing step: Save Web Data (data_processing)
+2025-11-01 19:06:11,961 - logger - INFO - [Task: web_scraping_test_20251101_190603] Data saved to JSON file: output/web_scraping_results.json
+2025-11-01 19:06:11,961 - logger - INFO - [Task: web_scraping_test_20251101_190603] Workflow completed successfully: web_scraping_test
+2025-11-01 19:06:14,188 - logger - INFO - WebDriver closed successfully
+2025-11-01 19:06:14,190 - logger - INFO - Workflow completed successfully
+2025-11-01 19:06:14,194 - logger - INFO - Data saved to JSON file: results_web_scraping_test_20251101_190603.json
+2025-11-01 19:07:16,908 - logger - INFO - Loading workflow from: examples/news_data_workflow.json
+2025-11-01 19:07:16,908 - logger - INFO - Workflow loaded: news_data_collection
+2025-11-01 19:07:16,909 - logger - INFO - Starting workflow execution
+2025-11-01 19:07:16,909 - logger - INFO - [Task: news_data_collection_20251101_190716] Starting workflow execution: News Data Collection Workflow
+2025-11-01 19:07:16,909 - logger - INFO - [Task: news_data_collection_20251101_190716] Executing step: Fetch News from API (api_request)
+2025-11-01 19:07:17,928 - logger - INFO - [Task: news_data_collection_20251101_190716] Successful GET request to https://jsonplaceholder.typicode.com/posts
+2025-11-01 19:07:17,929 - logger - INFO - [Task: news_data_collection_20251101_190716] Executing step: Filter Recent Posts (data_processing)
+2025-11-01 19:07:17,931 - logger - INFO - [Task: news_data_collection_20251101_190716] Filtered data: 10/100 records match criteria
+2025-11-01 19:07:17,931 - logger - INFO - [Task: news_data_collection_20251101_190716] Executing step: Navigate to News Website (web_navigation)
+2025-11-01 19:07:17,932 - WDM - INFO - ====== WebDriver manager ======
+2025-11-01 19:07:20,009 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 19:07:20,382 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 19:07:20,805 - WDM - INFO - Driver [C:\Users\Anuj mishra\.wdm\drivers\chromedriver\win64\142.0.7444.59\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2025-11-01 19:07:20,819 - logger - WARNING - Chrome setup failed: [WinError 193] %1 is not a valid Win32 application
+2025-11-01 19:07:22,879 - logger - INFO - WebDriver initialized successfully
+2025-11-01 19:07:25,685 - logger - INFO - [Task: news_data_collection_20251101_190716] Navigated to https://httpbin.org/html
+2025-11-01 19:07:25,686 - logger - INFO - [Task: news_data_collection_20251101_190716] Executing step: Extract Website Headlines (web_data_extraction)
+2025-11-01 19:07:25,782 - logger - INFO - [Task: news_data_collection_20251101_190716] Data extraction completed. Fields extracted: 2/2
+2025-11-01 19:07:25,782 - logger - INFO - [Task: news_data_collection_20251101_190716] Executing step: Merge All Data (data_processing)
+2025-11-01 19:07:25,783 - logger - INFO - [Task: news_data_collection_20251101_190716] Executing step: Save Combined Results (data_processing)
+2025-11-01 19:07:25,798 - logger - INFO - [Task: news_data_collection_20251101_190716] Data saved to JSON file: output/news_data_combined.json
+2025-11-01 19:07:25,799 - logger - INFO - [Task: news_data_collection_20251101_190716] Executing step: Export to CSV (data_processing)
+2025-11-01 19:07:25,811 - logger - INFO - [Task: news_data_collection_20251101_190716] Created DataFrame with 100 rows and 4 columns
+2025-11-01 19:07:25,827 - logger - INFO - [Task: news_data_collection_20251101_190716] Data saved to CSV file: output/news_data.csv
+2025-11-01 19:07:25,827 - logger - INFO - [Task: news_data_collection_20251101_190716] Workflow completed successfully: news_data_collection
+2025-11-01 19:07:28,057 - logger - INFO - WebDriver closed successfully
+2025-11-01 19:07:28,058 - logger - INFO - Workflow completed successfully
+2025-11-01 19:07:28,075 - logger - INFO - Data saved to JSON file: results_news_data_collection_20251101_190716.json
+2025-11-01 19:09:13,761 - logger - INFO - Loading workflow from: examples/sample_workflow.json
+2025-11-01 19:09:13,763 - logger - INFO - Workflow loaded: sample_data_extraction
+2025-11-01 19:09:13,763 - logger - INFO - Starting workflow execution
+2025-11-01 19:09:13,764 - logger - INFO - [Task: sample_data_extraction_20251101_190913] Starting workflow execution: Sample Data Extraction Workflow
+2025-11-01 19:09:13,764 - logger - INFO - [Task: sample_data_extraction_20251101_190913] Executing step: Navigate to Portal (web_navigation)
+2025-11-01 19:09:13,765 - WDM - INFO - ====== WebDriver manager ======
+2025-11-01 19:09:16,112 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 19:09:16,725 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 19:09:17,231 - WDM - INFO - Driver [C:\Users\Anuj mishra\.wdm\drivers\chromedriver\win64\142.0.7444.59\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2025-11-01 19:09:17,246 - logger - WARNING - Chrome setup failed: [WinError 193] %1 is not a valid Win32 application
+2025-11-01 19:09:19,488 - logger - INFO - WebDriver initialized successfully
+2025-11-01 19:09:20,160 - logger - ERROR - [Task: sample_data_extraction_20251101_190913] Failed to navigate to https://example-portal.com/login - Exception: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=142.0.7444.59)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff72bc87a35
+	0x7ff72bc87a90
+	0x7ff72ba016ad
+	0x7ff72b9fe1f8
+	0x7ff72b9eeb69
+	0x7ff72b9f0997
+	0x7ff72b9ef120
+	0x7ff72b9ee8d7
+	0x7ff72b9ee59b
+	0x7ff72b9ec105
+	0x7ff72b9ec99c
+	0x7ff72ba059ba
+	0x7ff72baac72e
+	0x7ff72ba8297a
+	0x7ff72baab8fb
+	0x7ff72ba4b068
+	0x7ff72ba4be93
+	0x7ff72bf429d0
+	0x7ff72bf3ce50
+	0x7ff72bf5cc45
+	0x7ff72bca30ce
+	0x7ff72bcaadbf
+	0x7ff72bc90c14
+	0x7ff72bc90dcf
+	0x7ff72bc76828
+	0x7ff90502e8d7
+	0x7ff906f2c53c
+
+2025-11-01 19:09:20,161 - logger - ERROR - [Task: sample_data_extraction_20251101_190913] Workflow failed at step 0: Navigate to Portal
+2025-11-01 19:09:22,399 - logger - INFO - WebDriver closed successfully
+2025-11-01 19:09:22,401 - logger - ERROR - Workflow execution failed
+2025-11-01 19:09:22,404 - logger - INFO - Data saved to JSON file: error_sample_data_extraction_20251101_190913.json
+2025-11-01 19:09:59,071 - logger - INFO - Loading workflow from: examples/sample_workflow.json
+2025-11-01 19:09:59,071 - logger - INFO - Workflow loaded: sample_data_extraction
+2025-11-01 19:09:59,071 - logger - INFO - Starting workflow execution
+2025-11-01 19:09:59,071 - logger - INFO - [Task: sample_data_extraction_20251101_190959] Starting workflow execution: Sample Data Extraction Workflow
+2025-11-01 19:09:59,071 - logger - INFO - [Task: sample_data_extraction_20251101_190959] Executing step: Navigate to Portal (web_navigation)
+2025-11-01 19:09:59,072 - WDM - INFO - ====== WebDriver manager ======
+2025-11-01 19:10:00,946 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 19:10:00,953 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): googlechromelabs.github.io:443
+2025-11-01 19:10:01,379 - urllib3.connectionpool - DEBUG - https://googlechromelabs.github.io:443 "GET /chrome-for-testing/latest-patch-versions-per-build.json HTTP/1.1" 200 13887
+2025-11-01 19:10:01,390 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 19:10:01,395 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): googlechromelabs.github.io:443
+2025-11-01 19:10:01,873 - urllib3.connectionpool - DEBUG - https://googlechromelabs.github.io:443 "GET /chrome-for-testing/latest-patch-versions-per-build.json HTTP/1.1" 200 13887
+2025-11-01 19:10:01,885 - WDM - INFO - Driver [C:\Users\Anuj mishra\.wdm\drivers\chromedriver\win64\142.0.7444.59\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2025-11-01 19:10:01,899 - logger - WARNING - Chrome setup failed: [WinError 193] %1 is not a valid Win32 application
+2025-11-01 19:10:01,901 - selenium.webdriver.common.selenium_manager - DEBUG - Selenium Manager binary found at: C:\Users\Anuj mishra\AppData\Local\Programs\Python\Python310\lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe
+2025-11-01 19:10:01,902 - selenium.webdriver.common.selenium_manager - DEBUG - Executing process: C:\Users\Anuj mishra\AppData\Local\Programs\Python\Python310\lib\site-packages\selenium\webdriver\common\windows\selenium-manager.exe --browser chrome --debug --output json
+2025-11-01 19:10:02,537 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver not found in PATH
+2025-11-01 19:10:02,539 - selenium.webdriver.common.selenium_manager - DEBUG - chrome detected at C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-11-01 19:10:02,539 - selenium.webdriver.common.selenium_manager - DEBUG - Running command: wmic datafile where name='C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe' get Version /value
+2025-11-01 19:10:02,539 - selenium.webdriver.common.selenium_manager - DEBUG - Output: "\r\r\n\r\r\nVersion=142.0.7444.59\r\r\n\r\r\n\r\r\n\r"
+2025-11-01 19:10:02,539 - selenium.webdriver.common.selenium_manager - DEBUG - Detected browser: chrome 142.0.7444.59
+2025-11-01 19:10:02,539 - selenium.webdriver.common.selenium_manager - DEBUG - Required driver: chromedriver 142.0.7444.59
+2025-11-01 19:10:02,540 - selenium.webdriver.common.selenium_manager - DEBUG - chromedriver 142.0.7444.59 already in the cache
+2025-11-01 19:10:02,540 - selenium.webdriver.common.selenium_manager - DEBUG - Driver path: C:\Users\Anuj mishra\.cache\selenium\chromedriver\win64\142.0.7444.59\chromedriver.exe
+2025-11-01 19:10:02,540 - selenium.webdriver.common.selenium_manager - DEBUG - Browser path: C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-11-01 19:10:02,540 - selenium.webdriver.common.selenium_manager - DEBUG - Using driver at: C:\Users\Anuj mishra\.cache\selenium\chromedriver\win64\142.0.7444.59\chromedriver.exe
+2025-11-01 19:10:02,549 - selenium.webdriver.common.service - DEBUG - Started executable: `C:\Users\Anuj mishra\.cache\selenium\chromedriver\win64\142.0.7444.59\chromedriver.exe` in a child process with pid: 14752
+2025-11-01 19:10:03,078 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:55533/session {"capabilities": {"firstMatch": [{}], "alwaysMatch": {"browserName": "chrome", "pageLoadStrategy": "normal", "browserVersion": null, "goog:chromeOptions": {"extensions": [], "binary": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe", "args": ["--headless", "--no-sandbox", "--disable-dev-shm-usage", "--disable-gpu", "--window-size=1920,1080", "--disable-web-security", "--allow-running-insecure-content"]}}}}
+2025-11-01 19:10:03,080 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:55533
+2025-11-01 19:10:03,966 - urllib3.connectionpool - DEBUG - http://localhost:55533 "POST /session HTTP/1.1" 200 907
+2025-11-01 19:10:03,966 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":{"capabilities":{"acceptInsecureCerts":false,"browserName":"chrome","browserVersion":"142.0.7444.59","chrome":{"chromedriverVersion":"142.0.7444.59 (4b8153ab58d3c3f4c9f7e4baad9616ecf80db5fa-refs/branch-heads/7444_52@{#4})","userDataDir":"C:\\Users\\ANUJMI~1\\AppData\\Local\\Temp\\scoped_dir14752_640244702"},"fedcm:accounts":true,"goog:chromeOptions":{"debuggerAddress":"localhost:55536"},"goog:processID":10340,"networkConnectionEnabled":false,"pageLoadStrategy":"normal","platformName":"windows","proxy":{},"setWindowRect":true,"strictFileInteractability":false,"timeouts":{"implicit":0,"pageLoad":300000,"script":30000},"unhandledPromptBehavior":"dismiss and notify","webauthn:extension:credBlob":true,"webauthn:extension:largeBlob":true,"webauthn:extension:minPinLength":true,"webauthn:extension:prf":true,"webauthn:virtualAuthenticators":true},"sessionId":"c9b99db570747aa0f0b9ef5086345c67"}} | headers=HTTPHeaderDict({'Content-Length': '907', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2025-11-01 19:10:03,968 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2025-11-01 19:10:03,969 - logger - INFO - WebDriver initialized successfully
+2025-11-01 19:10:03,970 - selenium.webdriver.remote.remote_connection - DEBUG - POST http://localhost:55533/session/c9b99db570747aa0f0b9ef5086345c67/url {"url": "https://example-portal.com/login"}
+2025-11-01 19:10:04,692 - urllib3.connectionpool - DEBUG - http://localhost:55533 "POST /session/c9b99db570747aa0f0b9ef5086345c67/url HTTP/1.1" 500 685
+2025-11-01 19:10:04,693 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=500 | data={"value":{"error":"unknown error","message":"unknown error: net::ERR_NAME_NOT_RESOLVED\n  (Session info: chrome=142.0.7444.59)","stacktrace":"Symbols not available. Dumping unresolved backtrace:\n\t0x7ff72bc87a35\n\t0x7ff72bc87a90\n\t0x7ff72ba016ad\n\t0x7ff72b9fe1f8\n\t0x7ff72b9eeb69\n\t0x7ff72b9f0997\n\t0x7ff72b9ef120\n\t0x7ff72b9ee8d7\n\t0x7ff72b9ee59b\n\t0x7ff72b9ec105\n\t0x7ff72b9ec99c\n\t0x7ff72ba059ba\n\t0x7ff72baac72e\n\t0x7ff72ba8297a\n\t0x7ff72baab8fb\n\t0x7ff72ba4b068\n\t0x7ff72ba4be93\n\t0x7ff72bf429d0\n\t0x7ff72bf3ce50\n\t0x7ff72bf5cc45\n\t0x7ff72bca30ce\n\t0x7ff72bcaadbf\n\t0x7ff72bc90c14\n\t0x7ff72bc90dcf\n\t0x7ff72bc76828\n\t0x7ff90502e8d7\n\t0x7ff906f2c53c\n"}} | headers=HTTPHeaderDict({'Content-Length': '685', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2025-11-01 19:10:04,695 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2025-11-01 19:10:04,695 - logger - ERROR - [Task: sample_data_extraction_20251101_190959] Failed to navigate to https://example-portal.com/login - Exception: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=142.0.7444.59)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff72bc87a35
+	0x7ff72bc87a90
+	0x7ff72ba016ad
+	0x7ff72b9fe1f8
+	0x7ff72b9eeb69
+	0x7ff72b9f0997
+	0x7ff72b9ef120
+	0x7ff72b9ee8d7
+	0x7ff72b9ee59b
+	0x7ff72b9ec105
+	0x7ff72b9ec99c
+	0x7ff72ba059ba
+	0x7ff72baac72e
+	0x7ff72ba8297a
+	0x7ff72baab8fb
+	0x7ff72ba4b068
+	0x7ff72ba4be93
+	0x7ff72bf429d0
+	0x7ff72bf3ce50
+	0x7ff72bf5cc45
+	0x7ff72bca30ce
+	0x7ff72bcaadbf
+	0x7ff72bc90c14
+	0x7ff72bc90dcf
+	0x7ff72bc76828
+	0x7ff90502e8d7
+	0x7ff906f2c53c
+
+2025-11-01 19:10:04,696 - logger - ERROR - [Task: sample_data_extraction_20251101_190959] Workflow failed at step 0: Navigate to Portal
+2025-11-01 19:10:04,697 - selenium.webdriver.remote.remote_connection - DEBUG - DELETE http://localhost:55533/session/c9b99db570747aa0f0b9ef5086345c67 {}
+2025-11-01 19:10:04,814 - urllib3.connectionpool - DEBUG - http://localhost:55533 "DELETE /session/c9b99db570747aa0f0b9ef5086345c67 HTTP/1.1" 200 14
+2025-11-01 19:10:04,815 - selenium.webdriver.remote.remote_connection - DEBUG - Remote response: status=200 | data={"value":null} | headers=HTTPHeaderDict({'Content-Length': '14', 'Content-Type': 'application/json; charset=utf-8', 'cache-control': 'no-cache'})
+2025-11-01 19:10:04,815 - selenium.webdriver.remote.remote_connection - DEBUG - Finished Request
+2025-11-01 19:10:06,950 - logger - INFO - WebDriver closed successfully
+2025-11-01 19:10:06,952 - logger - ERROR - Workflow execution failed
+2025-11-01 19:10:06,955 - logger - INFO - Data saved to JSON file: error_sample_data_extraction_20251101_190959.json
+2025-11-01 19:10:19,674 - logger - INFO - Loading workflow from: examples/sample_workflow.json
+2025-11-01 19:10:19,674 - logger - INFO - Workflow loaded: sample_data_extraction
+2025-11-01 19:10:19,674 - logger - INFO - Starting workflow execution
+2025-11-01 19:10:19,675 - logger - INFO - [Task: sample_data_extraction_20251101_191019] Starting workflow execution: Sample Data Extraction Workflow
+2025-11-01 19:10:19,675 - logger - INFO - [Task: sample_data_extraction_20251101_191019] Executing step: Navigate to Portal (web_navigation)
+2025-11-01 19:10:19,676 - WDM - INFO - ====== WebDriver manager ======
+2025-11-01 19:10:22,047 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 19:10:22,561 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-01 19:10:23,181 - WDM - INFO - Driver [C:\Users\Anuj mishra\.wdm\drivers\chromedriver\win64\142.0.7444.59\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2025-11-01 19:10:23,196 - logger - WARNING - Chrome setup failed: [WinError 193] %1 is not a valid Win32 application
+2025-11-01 19:10:25,292 - logger - INFO - WebDriver initialized successfully
+2025-11-01 19:10:25,608 - logger - ERROR - [Task: sample_data_extraction_20251101_191019] Failed to navigate to https://example-portal.com/login - Exception: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=142.0.7444.59)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff72bc87a35
+	0x7ff72bc87a90
+	0x7ff72ba016ad
+	0x7ff72b9fe1f8
+	0x7ff72b9eeb69
+	0x7ff72b9f0997
+	0x7ff72b9ef120
+	0x7ff72b9ee8d7
+	0x7ff72b9ee59b
+	0x7ff72b9ec105
+	0x7ff72b9ec99c
+	0x7ff72ba059ba
+	0x7ff72baac72e
+	0x7ff72ba8297a
+	0x7ff72baab8fb
+	0x7ff72ba4b068
+	0x7ff72ba4be93
+	0x7ff72bf429d0
+	0x7ff72bf3ce50
+	0x7ff72bf5cc45
+	0x7ff72bca30ce
+	0x7ff72bcaadbf
+	0x7ff72bc90c14
+	0x7ff72bc90dcf
+	0x7ff72bc76828
+	0x7ff90502e8d7
+	0x7ff906f2c53c
+
+2025-11-01 19:10:25,608 - logger - ERROR - [Task: sample_data_extraction_20251101_191019] Workflow failed at step 0: Navigate to Portal
+2025-11-01 19:10:27,866 - logger - INFO - WebDriver closed successfully
+2025-11-01 19:10:27,868 - logger - ERROR - Workflow execution failed
+2025-11-01 19:10:27,870 - logger - INFO - Data saved to JSON file: error_sample_data_extraction_20251101_191019.json
+2025-11-01 19:11:35,610 - logger - INFO - Loading workflow from: examples/api_only_workflow.json
+2025-11-01 19:11:35,611 - logger - INFO - Workflow loaded: api_test_workflow
+2025-11-01 19:11:35,611 - logger - INFO - Starting workflow execution
+2025-11-01 19:11:35,611 - logger - INFO - [Task: api_test_workflow_20251101_191135] Starting workflow execution: API Test Workflow
+2025-11-01 19:11:35,612 - logger - INFO - [Task: api_test_workflow_20251101_191135] Executing step: Fetch JSON Data (api_request)
+2025-11-01 19:11:35,612 - logger - DEBUG - [Task: api_test_workflow_20251101_191135] Making GET request to https://jsonplaceholder.typicode.com/posts/1 (attempt 1)
+2025-11-01 19:11:35,618 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): jsonplaceholder.typicode.com:443
+2025-11-01 19:11:39,149 - urllib3.connectionpool - DEBUG - https://jsonplaceholder.typicode.com:443 "GET /posts/1 HTTP/1.1" 200 None
+2025-11-01 19:11:39,150 - logger - DEBUG - [Task: api_test_workflow_20251101_191135] Response status: 200
+2025-11-01 19:11:39,151 - logger - INFO - [Task: api_test_workflow_20251101_191135] Successful GET request to https://jsonplaceholder.typicode.com/posts/1
+2025-11-01 19:11:39,151 - logger - INFO - [Task: api_test_workflow_20251101_191135] Executing step: Save API Results (data_processing)
+2025-11-01 19:11:39,155 - logger - INFO - [Task: api_test_workflow_20251101_191135] Data saved to JSON file: output/api_test_results.json
+2025-11-01 19:11:39,156 - logger - INFO - [Task: api_test_workflow_20251101_191135] Workflow completed successfully: api_test_workflow
+2025-11-01 19:11:39,156 - logger - INFO - Workflow completed successfully
+2025-11-01 19:11:39,160 - logger - INFO - Data saved to JSON file: results_api_test_workflow_20251101_191135.json
+2025-11-01 19:11:57,570 - logger - INFO - Loading workflow from: examples/diagnostic_workflow.json
+2025-11-01 19:11:57,571 - logger - INFO - Workflow loaded: diagnostic_test
+2025-11-01 19:11:57,571 - logger - INFO - Starting workflow execution
+2025-11-01 19:11:57,572 - logger - INFO - [Task: diagnostic_test_20251101_191157] Starting workflow execution: Diagnostic Test Workflow
+2025-11-01 19:11:57,572 - logger - INFO - [Task: diagnostic_test_20251101_191157] Executing step: Test API Connection (api_request)
+2025-11-01 19:11:59,111 - logger - INFO - [Task: diagnostic_test_20251101_191157] Successful GET request to https://httpbin.org/json
+2025-11-01 19:11:59,112 - logger - INFO - [Task: diagnostic_test_20251101_191157] Executing step: Save Test Results (data_processing)
+2025-11-01 19:11:59,115 - logger - INFO - [Task: diagnostic_test_20251101_191157] Data saved to JSON file: output/diagnostic_results.json
+2025-11-01 19:11:59,116 - logger - INFO - [Task: diagnostic_test_20251101_191157] Workflow completed successfully: diagnostic_test
+2025-11-01 19:11:59,117 - logger - INFO - Workflow completed successfully
+2025-11-01 19:11:59,123 - logger - INFO - Data saved to JSON file: results_diagnostic_test_20251101_191157.json
+2025-11-01 19:12:33,829 - logger - INFO - Loading workflow from: examples/my_working_workflow.json
+2025-11-01 19:12:33,830 - logger - INFO - Workflow loaded: my_working_example
+2025-11-01 19:12:33,830 - logger - INFO - Starting workflow execution
+2025-11-01 19:12:33,831 - logger - INFO - [Task: my_working_example_20251101_191233] Starting workflow execution: My Working Example Workflow
+2025-11-01 19:12:33,831 - logger - INFO - [Task: my_working_example_20251101_191233] Executing step: Get User Data (api_request)
+2025-11-01 19:12:34,449 - logger - INFO - [Task: my_working_example_20251101_191233] Successful GET request to https://jsonplaceholder.typicode.com/users/1
+2025-11-01 19:12:34,450 - logger - INFO - [Task: my_working_example_20251101_191233] Executing step: Get User Posts (api_request)
+2025-11-01 19:12:34,656 - logger - INFO - [Task: my_working_example_20251101_191233] Successful GET request to https://jsonplaceholder.typicode.com/users/1/posts
+2025-11-01 19:12:34,657 - logger - INFO - [Task: my_working_example_20251101_191233] Executing step: Save User Profile (data_processing)
+2025-11-01 19:12:34,661 - logger - INFO - [Task: my_working_example_20251101_191233] Data saved to JSON file: output/user_profile.json
+2025-11-01 19:12:34,661 - logger - INFO - [Task: my_working_example_20251101_191233] Workflow completed successfully: my_working_example
+2025-11-01 19:12:34,661 - logger - INFO - Workflow completed successfully
+2025-11-01 19:12:34,664 - logger - INFO - Data saved to JSON file: results_my_working_example_20251101_191233.json
+2025-11-01 19:13:43,109 - logger - INFO - Scheduled workflow: examples/api_only_workflow.json (interval)
+2025-11-01 19:13:43,111 - logger - INFO - Starting workflow scheduler
+2025-11-01 19:18:43,143 - logger - INFO - Running scheduled workflow: examples/api_only_workflow.json
+2025-11-01 19:18:44,333 - logger - INFO - Loading workflow from: examples/api_only_workflow.json
+2025-11-01 19:18:44,333 - logger - INFO - Workflow loaded: api_test_workflow
+2025-11-01 19:18:44,333 - logger - INFO - Starting workflow execution
+2025-11-01 19:18:44,333 - logger - INFO - [Task: api_test_workflow_20251101_191844] Starting workflow execution: API Test Workflow
+2025-11-01 19:18:44,333 - logger - INFO - [Task: api_test_workflow_20251101_191844] Executing step: Fetch JSON Data (api_request)
+2025-11-01 19:18:45,741 - logger - INFO - [Task: api_test_workflow_20251101_191844] Successful GET request to https://jsonplaceholder.typicode.com/posts/1
+2025-11-01 19:18:45,741 - logger - INFO - [Task: api_test_workflow_20251101_191844] Executing step: Save API Results (data_processing)
+2025-11-01 19:18:45,742 - logger - INFO - [Task: api_test_workflow_20251101_191844] Data saved to JSON file: output/api_test_results.json
+2025-11-01 19:18:45,742 - logger - INFO - [Task: api_test_workflow_20251101_191844] Workflow completed successfully: api_test_workflow
+2025-11-01 19:18:45,742 - logger - INFO - Workflow completed successfully
+2025-11-01 19:18:45,849 - logger - ERROR - Scheduled workflow failed: examples/api_only_workflow.json
+2025-11-01 19:18:45,850 - logger - ERROR - Error output: 2025-11-01 19:18:44,333 - logger - INFO - Loading workflow from: examples/api_only_workflow.json
+2025-11-01 19:18:44,333 - logger - INFO - Workflow loaded: api_test_workflow
+2025-11-01 19:18:44,333 - logger - INFO - Starting workflow execution
+2025-11-01 19:18:44,333 - logger - INFO - [Task: api_test_workflow_20251101_191844] Starting workflow execution: API Test Workflow
+2025-11-01 19:18:44,333 - logger - INFO - [Task: api_test_workflow_20251101_191844] Executing step: Fetch JSON Data (api_request)
+2025-11-01 19:18:45,741 - logger - INFO - [Task: api_test_workflow_20251101_191844] Successful GET request to https://jsonplaceholder.typicode.com/posts/1
+2025-11-01 19:18:45,741 - logger - INFO - [Task: api_test_workflow_20251101_191844] Executing step: Save API Results (data_processing)
+2025-11-01 19:18:45,742 - logger - INFO - [Task: api_test_workflow_20251101_191844] Data saved to JSON file: output/api_test_results.json
+2025-11-01 19:18:45,742 - logger - INFO - [Task: api_test_workflow_20251101_191844] Workflow completed successfully: api_test_workflow
+2025-11-01 19:18:45,742 - logger - INFO - Workflow completed successfully
+Traceback (most recent call last):
+  File "C:\Users\Anuj mishra\task-automation-tool\main.py", line 79, in <module>
+    main()
+  File "C:\Users\Anuj mishra\task-automation-tool\main.py", line 56, in main
+    print(f"\n\u2705 Workflow completed successfully!")
+  File "C:\Users\Anuj mishra\AppData\Local\Programs\Python\Python310\lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+
+2025-11-01 19:20:59,465 - logger - INFO - Scheduled workflow: examples/api_only_workflow.json (interval)
+2025-11-01 19:20:59,467 - logger - INFO - Starting workflow scheduler
+2025-11-01 19:22:42,634 - logger - INFO - Scheduled workflow: examples/api_only_workflow.json (interval)
+2025-11-01 19:22:42,634 - logger - INFO - Starting workflow scheduler
+2025-11-01 19:23:45,915 - logger - INFO - Running scheduled workflow: examples/api_only_workflow.json
+2025-11-01 19:23:47,426 - logger - INFO - Loading workflow from: examples/api_only_workflow.json
+2025-11-01 19:23:47,426 - logger - INFO - Workflow loaded: api_test_workflow
+2025-11-01 19:23:47,426 - logger - INFO - Starting workflow execution
+2025-11-01 19:23:47,426 - logger - INFO - [Task: api_test_workflow_20251101_192347] Starting workflow execution: API Test Workflow
+2025-11-01 19:23:47,426 - logger - INFO - [Task: api_test_workflow_20251101_192347] Executing step: Fetch JSON Data (api_request)
+2025-11-01 19:23:48,445 - logger - INFO - [Task: api_test_workflow_20251101_192347] Successful GET request to https://jsonplaceholder.typicode.com/posts/1
+2025-11-01 19:23:48,446 - logger - INFO - [Task: api_test_workflow_20251101_192347] Executing step: Save API Results (data_processing)
+2025-11-01 19:23:48,448 - logger - INFO - [Task: api_test_workflow_20251101_192347] Data saved to JSON file: output/api_test_results.json
+2025-11-01 19:23:48,450 - logger - INFO - [Task: api_test_workflow_20251101_192347] Workflow completed successfully: api_test_workflow
+2025-11-01 19:23:48,450 - logger - INFO - Workflow completed successfully
+2025-11-01 19:23:48,558 - logger - ERROR - Scheduled workflow failed: examples/api_only_workflow.json
+2025-11-01 19:23:48,558 - logger - ERROR - Error output: 2025-11-01 19:23:47,426 - logger - INFO - Loading workflow from: examples/api_only_workflow.json
+2025-11-01 19:23:47,426 - logger - INFO - Workflow loaded: api_test_workflow
+2025-11-01 19:23:47,426 - logger - INFO - Starting workflow execution
+2025-11-01 19:23:47,426 - logger - INFO - [Task: api_test_workflow_20251101_192347] Starting workflow execution: API Test Workflow
+2025-11-01 19:23:47,426 - logger - INFO - [Task: api_test_workflow_20251101_192347] Executing step: Fetch JSON Data (api_request)
+2025-11-01 19:23:48,445 - logger - INFO - [Task: api_test_workflow_20251101_192347] Successful GET request to https://jsonplaceholder.typicode.com/posts/1
+2025-11-01 19:23:48,446 - logger - INFO - [Task: api_test_workflow_20251101_192347] Executing step: Save API Results (data_processing)
+2025-11-01 19:23:48,448 - logger - INFO - [Task: api_test_workflow_20251101_192347] Data saved to JSON file: output/api_test_results.json
+2025-11-01 19:23:48,450 - logger - INFO - [Task: api_test_workflow_20251101_192347] Workflow completed successfully: api_test_workflow
+2025-11-01 19:23:48,450 - logger - INFO - Workflow completed successfully
+Traceback (most recent call last):
+  File "C:\Users\Anuj mishra\task-automation-tool\main.py", line 79, in <module>
+    main()
+  File "C:\Users\Anuj mishra\task-automation-tool\main.py", line 56, in main
+    print(f"\n\u2705 Workflow completed successfully!")
+  File "C:\Users\Anuj mishra\AppData\Local\Programs\Python\Python310\lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+
+2025-11-01 19:27:42,690 - logger - INFO - Running scheduled workflow: examples/api_only_workflow.json
+2025-11-01 19:27:43,731 - logger - INFO - Loading workflow from: examples/api_only_workflow.json
+2025-11-01 19:27:43,731 - logger - INFO - Workflow loaded: api_test_workflow
+2025-11-01 19:27:43,731 - logger - INFO - Starting workflow execution
+2025-11-01 19:27:43,731 - logger - INFO - [Task: api_test_workflow_20251101_192743] Starting workflow execution: API Test Workflow
+2025-11-01 19:27:43,731 - logger - INFO - [Task: api_test_workflow_20251101_192743] Executing step: Fetch JSON Data (api_request)
+2025-11-01 19:27:44,791 - logger - INFO - [Task: api_test_workflow_20251101_192743] Successful GET request to https://jsonplaceholder.typicode.com/posts/1
+2025-11-01 19:27:44,792 - logger - INFO - [Task: api_test_workflow_20251101_192743] Executing step: Save API Results (data_processing)
+2025-11-01 19:27:44,794 - logger - INFO - [Task: api_test_workflow_20251101_192743] Data saved to JSON file: output/api_test_results.json
+2025-11-01 19:27:44,794 - logger - INFO - [Task: api_test_workflow_20251101_192743] Workflow completed successfully: api_test_workflow
+2025-11-01 19:27:44,794 - logger - INFO - Workflow completed successfully
+2025-11-01 19:27:44,875 - logger - ERROR - Scheduled workflow failed: examples/api_only_workflow.json
+2025-11-01 19:27:44,875 - logger - ERROR - Error output: 2025-11-01 19:27:43,731 - logger - INFO - Loading workflow from: examples/api_only_workflow.json
+2025-11-01 19:27:43,731 - logger - INFO - Workflow loaded: api_test_workflow
+2025-11-01 19:27:43,731 - logger - INFO - Starting workflow execution
+2025-11-01 19:27:43,731 - logger - INFO - [Task: api_test_workflow_20251101_192743] Starting workflow execution: API Test Workflow
+2025-11-01 19:27:43,731 - logger - INFO - [Task: api_test_workflow_20251101_192743] Executing step: Fetch JSON Data (api_request)
+2025-11-01 19:27:44,791 - logger - INFO - [Task: api_test_workflow_20251101_192743] Successful GET request to https://jsonplaceholder.typicode.com/posts/1
+2025-11-01 19:27:44,792 - logger - INFO - [Task: api_test_workflow_20251101_192743] Executing step: Save API Results (data_processing)
+2025-11-01 19:27:44,794 - logger - INFO - [Task: api_test_workflow_20251101_192743] Data saved to JSON file: output/api_test_results.json
+2025-11-01 19:27:44,794 - logger - INFO - [Task: api_test_workflow_20251101_192743] Workflow completed successfully: api_test_workflow
+2025-11-01 19:27:44,794 - logger - INFO - Workflow completed successfully
+Traceback (most recent call last):
+  File "C:\Users\Anuj mishra\task-automation-tool\main.py", line 79, in <module>
+    main()
+  File "C:\Users\Anuj mishra\task-automation-tool\main.py", line 56, in main
+    print(f"\n\u2705 Workflow completed successfully!")
+  File "C:\Users\Anuj mishra\AppData\Local\Programs\Python\Python310\lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 2: character maps to <undefined>
+

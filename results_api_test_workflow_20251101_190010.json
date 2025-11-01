@@ -1,0 +1,51 @@
+{
+  "workflow_id": "api_test_workflow",
+  "task_id": "api_test_workflow_20251101_190010",
+  "start_time": "2025-11-01T19:00:10.920272",
+  "steps": [
+    {
+      "step_index": 0,
+      "name": "Fetch JSON Data",
+      "type": "api_request",
+      "success": true,
+      "start_time": "2025-11-01T19:00:10.920272",
+      "data": {
+        "api_data": {
+          "userId": 1,
+          "id": 1,
+          "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+          "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+        }
+      },
+      "end_time": "2025-11-01T19:00:13.201179"
+    },
+    {
+      "step_index": 1,
+      "name": "Save API Results",
+      "type": "data_processing",
+      "success": true,
+      "start_time": "2025-11-01T19:00:13.201179",
+      "data": {
+        "processed_data": {
+          "saved": true,
+          "filename": "output/api_test_results.json"
+        }
+      },
+      "end_time": "2025-11-01T19:00:13.205398"
+    }
+  ],
+  "success": true,
+  "data": {
+    "api_data": {
+      "userId": 1,
+      "id": 1,
+      "title": "sunt aut facere repellat provident occaecati excepturi optio reprehenderit",
+      "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+    },
+    "processed_data": {
+      "saved": true,
+      "filename": "output/api_test_results.json"
+    }
+  },
+  "end_time": "2025-11-01T19:00:13.205398"
+}

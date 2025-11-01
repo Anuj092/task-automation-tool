@@ -1,0 +1,28 @@
+{
+  "id": "web_scraping_test",
+  "name": "Web Scraping Test Workflow",
+  "description": "Extract data from a real website for testing",
+  "version": "1.0",
+  "steps": [
+    {
+      "name": "Navigate to Test Page",
+      "type": "web_navigation",
+      "url": "https://httpbin.org/html"
+    },
+    {
+      "name": "Extract Page Data",
+      "type": "web_data_extraction",
+      "extraction_type": "fields",
+      "selectors": {
+        "title": "h1",
+        "first_paragraph": "p:first-of-type"
+      }
+    },
+    {
+      "name": "Save Web Data",
+      "type": "data_processing",
+      "operation": "save_json",
+      "filename": "output/web_scraping_results.json"
+    }
+  ]
+}

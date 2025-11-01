@@ -1,0 +1,39 @@
+{
+  "id": "form_submission_automation",
+  "name": "Automated Form Submission Workflow",
+  "description": "Fill and submit forms with data from API",
+  "version": "1.0",
+  "steps": [
+    {
+      "name": "Fetch Form Data from API",
+      "type": "api_request",
+      "method": "GET",
+      "url": "https://api.example.com/v1/form-data",
+      "headers": {
+        "Authorization": "Bearer your_token_here"
+      }
+    },
+    {
+      "name": "Navigate to Form Page",
+      "type": "web_navigation",
+      "url": "https://example-form.com/submit"
+    },
+    {
+      "name": "Fill and Submit Form",
+      "type": "form_submission",
+      "form_data": {
+        "#first_name": "{{api_data.first_name}}",
+        "#last_name": "{{api_data.last_name}}",
+        "#email": "{{api_data.email}}",
+        "#company": "{{api_data.company}}"
+      },
+      "submit_selector": "#submit-button"
+    },
+    {
+      "name": "Save Submission Results",
+      "type": "data_processing",
+      "operation": "save_json",
+      "filename": "output/form_submission_results.json"
+    }
+  ]
+}

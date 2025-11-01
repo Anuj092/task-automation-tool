@@ -1,0 +1,23 @@
+{
+  "id": "diagnostic_test",
+  "name": "Diagnostic Test Workflow",
+  "description": "Simple workflow to test basic functionality",
+  "version": "1.0",
+  "steps": [
+    {
+      "name": "Test API Connection",
+      "type": "api_request",
+      "method": "GET",
+      "url": "https://httpbin.org/json",
+      "headers": {
+        "Accept": "application/json"
+      }
+    },
+    {
+      "name": "Save Test Results",
+      "type": "data_processing",
+      "operation": "save_json",
+      "filename": "output/diagnostic_results.json"
+    }
+  ]
+}

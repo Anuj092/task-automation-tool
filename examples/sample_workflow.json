@@ -1,0 +1,59 @@
+{
+  "id": "sample_data_extraction",
+  "name": "Sample Data Extraction Workflow",
+  "description": "Extract data from web portal and merge with API data",
+  "version": "1.0",
+  "steps": [
+    {
+      "name": "Navigate to Portal",
+      "type": "web_navigation",
+      "url": "https://example-portal.com/login"
+    },
+    {
+      "name": "Login to Portal",
+      "type": "web_login",
+      "username": "your_username",
+      "password": "your_password",
+      "username_selector": "#username",
+      "password_selector": "#password",
+      "submit_selector": "#login-button"
+    },
+    {
+      "name": "Navigate to Data Page",
+      "type": "web_navigation",
+      "url": "https://example-portal.com/dashboard/data"
+    },
+    {
+      "name": "Extract Dashboard Data",
+      "type": "web_data_extraction",
+      "extraction_type": "fields",
+      "selectors": {
+        "total_users": ".metric-card[data-metric='users'] .value",
+        "revenue": ".metric-card[data-metric='revenue'] .value",
+        "conversion_rate": ".metric-card[data-metric='conversion'] .value"
+      }
+    },
+    {
+      "name": "Fetch API Data",
+      "type": "api_request",
+      "method": "GET",
+      "url": "https://api.example.com/v1/analytics",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "auth_token": "your_api_token"
+    },
+    {
+      "name": "Merge Data Sources",
+      "type": "data_processing",
+      "operation": "merge",
+      "merge_key": "date"
+    },
+    {
+      "name": "Save Results",
+      "type": "data_processing",
+      "operation": "save_json",
+      "filename": "output/merged_data.json"
+    }
+  ]
+}

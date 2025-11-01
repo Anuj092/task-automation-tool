@@ -1,0 +1,81 @@
+{
+  "workflow_id": "diagnostic_test",
+  "task_id": "diagnostic_test_20251101_191157",
+  "start_time": "2025-11-01T19:11:57.572418",
+  "steps": [
+    {
+      "step_index": 0,
+      "name": "Test API Connection",
+      "type": "api_request",
+      "success": true,
+      "start_time": "2025-11-01T19:11:57.572418",
+      "data": {
+        "api_data": {
+          "slideshow": {
+            "author": "Yours Truly",
+            "date": "date of publication",
+            "slides": [
+              {
+                "title": "Wake up to WonderWidgets!",
+                "type": "all"
+              },
+              {
+                "items": [
+                  "Why <em>WonderWidgets</em> are great",
+                  "Who <em>buys</em> WonderWidgets"
+                ],
+                "title": "Overview",
+                "type": "all"
+              }
+            ],
+            "title": "Sample Slide Show"
+          }
+        }
+      },
+      "end_time": "2025-11-01T19:11:59.112197"
+    },
+    {
+      "step_index": 1,
+      "name": "Save Test Results",
+      "type": "data_processing",
+      "success": true,
+      "start_time": "2025-11-01T19:11:59.113209",
+      "data": {
+        "processed_data": {
+          "saved": true,
+          "filename": "output/diagnostic_results.json"
+        }
+      },
+      "end_time": "2025-11-01T19:11:59.116732"
+    }
+  ],
+  "success": true,
+  "data": {
+    "api_data": {
+      "slideshow": {
+        "author": "Yours Truly",
+        "date": "date of publication",
+        "slides": [
+          {
+            "title": "Wake up to WonderWidgets!",
+            "type": "all"
+          },
+          {
+            "items": [
+              "Why <em>WonderWidgets</em> are great",
+              "Who <em>buys</em> WonderWidgets"
+            ],
+            "title": "Overview",
+            "type": "all"
+          }
+        ],
+        "title": "Sample Slide Show"
+      }
+    },
+    "processed_data": {
+      "saved": true,
+      "filename": "output/diagnostic_results.json"
+    }
+  },
+  "end_time": "2025-11-01T19:11:59.116732"
+}

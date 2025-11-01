@@ -1,0 +1,11 @@
+{
+  "workflows": [
+    {
+      "workflow_file": "examples/api_only_workflow.json",
+      "schedule": {
+        "type": "interval",
+        "value": "5"
+      }
+    }
+  ]
+}

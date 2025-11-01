@@ -1,0 +1,56 @@
+{
+  "id": "news_data_collection",
+  "name": "News Data Collection Workflow",
+  "description": "Collect news data from web and API sources",
+  "version": "1.0",
+  "steps": [
+    {
+      "name": "Fetch News from API",
+      "type": "api_request",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "headers": {
+        "Accept": "application/json"
+      }
+    },
+    {
+      "name": "Filter Recent Posts",
+      "type": "data_processing",
+      "operation": "filter",
+      "filters": {
+        "userId": 1
+      }
+    },
+    {
+      "name": "Navigate to News Website",
+      "type": "web_navigation",
+      "url": "https://httpbin.org/html"
+    },
+    {
+      "name": "Extract Website Headlines",
+      "type": "web_data_extraction",
+      "extraction_type": "fields",
+      "selectors": {
+        "main_headline": "h1",
+        "content_preview": "p:first-of-type"
+      }
+    },
+    {
+      "name": "Merge All Data",
+      "type": "data_processing",
+      "operation": "merge"
+    },
+    {
+      "name": "Save Combined Results",
+      "type": "data_processing",
+      "operation": "save_json",
+      "filename": "output/news_data_combined.json"
+    },
+    {
+      "name": "Export to CSV",
+      "type": "data_processing",
+      "operation": "save_csv",
+      "filename": "output/news_data.csv"
+    }
+  ]
+}

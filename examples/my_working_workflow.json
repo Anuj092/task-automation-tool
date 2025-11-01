@@ -1,0 +1,32 @@
+{
+  "id": "my_working_example",
+  "name": "My Working Example Workflow",
+  "description": "A guaranteed working workflow for testing",
+  "version": "1.0",
+  "steps": [
+    {
+      "name": "Get User Data",
+      "type": "api_request",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/users/1",
+      "headers": {
+        "Accept": "application/json"
+      }
+    },
+    {
+      "name": "Get User Posts",
+      "type": "api_request",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/users/1/posts",
+      "headers": {
+        "Accept": "application/json"
+      }
+    },
+    {
+      "name": "Save User Profile",
+      "type": "data_processing",
+      "operation": "save_json",
+      "filename": "output/user_profile.json"
+    }
+  ]
+}

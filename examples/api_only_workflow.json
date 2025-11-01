@@ -1,0 +1,23 @@
+{
+  "id": "api_test_workflow",
+  "name": "API Test Workflow",
+  "description": "Simple API test workflow without web automation",
+  "version": "1.0",
+  "steps": [
+    {
+      "name": "Fetch JSON Data",
+      "type": "api_request",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/posts/1",
+      "headers": {
+        "Accept": "application/json"
+      }
+    },
+    {
+      "name": "Save API Results",
+      "type": "data_processing",
+      "operation": "save_json",
+      "filename": "output/api_test_results.json"
+    }
+  ]
+}

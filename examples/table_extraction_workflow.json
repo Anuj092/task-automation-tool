@@ -1,0 +1,51 @@
+{
+  "id": "table_data_extraction",
+  "name": "Table Data Extraction Workflow",
+  "description": "Extract table data from web page and save as CSV",
+  "version": "1.0",
+  "steps": [
+    {
+      "name": "Navigate to Data Table Page",
+      "type": "web_navigation",
+      "url": "https://example-site.com/data-table"
+    },
+    {
+      "name": "Extract Table Data",
+      "type": "web_data_extraction",
+      "extraction_type": "table",
+      "table_selector": "#data-table"
+    },
+    {
+      "name": "Filter Data",
+      "type": "data_processing",
+      "operation": "filter",
+      "filters": {
+        "status": "active",
+        "category": "premium"
+      }
+    },
+    {
+      "name": "Save as CSV",
+      "type": "data_processing",
+      "operation": "save_csv",
+      "filename": "output/filtered_table_data.csv"
+    },
+    {
+      "name": "Aggregate Data",
+      "type": "data_processing",
+      "operation": "aggregate",
+      "group_by": "category",
+      "aggregations": {
+        "revenue": "sum",
+        "users": "count",
+        "rating": "mean"
+      }
+    },
+    {
+      "name": "Save Aggregated Results",
+      "type": "data_processing",
+      "operation": "save_json",
+      "filename": "output/aggregated_data.json"
+    }
+  ]
+}
